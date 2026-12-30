@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Large data — regenerate from source, do not commit
+*.duckdb
+*.gpkg
+*.osm.pbf
+*.zip
+prescriber_raw.csv
+prescriber_features.csv
+prescriber_segmented.csv
+prescriber_targeted.csv
+prescriber_final.csv
+bi_extract_prescribers.csv
+openpayments_npi.csv
+propensity_scores.csv
+op_diab.csv
+top_2000_targets.csv
+whitespace_top_2000.csv
+call_plan_by_state.csv
+powerbi/
+
+# Anything over ~25 MB should not be here.
+# GitHub warns at 50 MB and hard-rejects at 100 MB per file.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Office lock files
+~$*

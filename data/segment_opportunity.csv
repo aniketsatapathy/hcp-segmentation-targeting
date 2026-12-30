@@ -1,0 +1,6 @@
+segment_name,prescribers,claims,share,score,opp,tierA,opp_bn,pct_claims
+Core High-Volume,73634,70062245.0,0.334,0.567,52255274128.014,43137,52.26,67.6
+Insulin-Intensive Managers,25023,6665328.0,0.228,0.377,5727107094.656,4974,5.73,6.4
+Low-Volume Metformin-Only,42794,3176873.0,0.095,0.189,3208057046.485,991,3.21,3.1
+Mid-Volume Generalists,95401,19468980.0,0.374,0.294,14242464395.928,6252,14.24,18.8
+Specialist New-Class Adopters,39915,4310904.0,0.935,0.021,372707908.72,0,0.37,4.2

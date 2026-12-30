@@ -1,0 +1,58 @@
+{
+  "with_engagement": {
+    "DecisionTree": {
+      "roc_auc": 0.7807,
+      "pr_auc": 0.5937,
+      "baseline_pr_auc": 0.2568,
+      "threshold": 0.528,
+      "precision": 0.6143,
+      "recall": 0.4747,
+      "accuracy": 0.7886,
+      "tn": 46128,
+      "fp": 5296,
+      "fn": 9333,
+      "tp": 8435
+    },
+    "RandomForest": {
+      "roc_auc": 0.8461,
+      "pr_auc": 0.7234,
+      "baseline_pr_auc": 0.2568,
+      "threshold": 0.556,
+      "precision": 0.596,
+      "recall": 0.6676,
+      "accuracy": 0.7984,
+      "tn": 43383,
+      "fp": 8041,
+      "fn": 5906,
+      "tp": 11862
+    }
+  },
+  "no_engagement": {
+    "DecisionTree": {
+      "roc_auc": 0.7632,
+      "pr_auc": 0.5519,
+      "baseline_pr_auc": 0.2568,
+      "threshold": 0.54,
+      "precision": 0.4408,
+      "recall": 0.6954,
+      "accuracy": 0.6953,
+      "tn": 35751,
+      "fp": 15673,
+      "fn": 5413,
+      "tp": 12355
+    },
+    "RandomForest": {
+      "roc_auc": 0.8368,
+      "pr_auc": 0.7107,
+      "baseline_pr_auc": 0.2568,
+      "threshold": 0.576,
+      "precision": 0.6113,
+      "recall": 0.6159,
+      "accuracy": 0.8008,
+      "tn": 44465,
+      "fp": 6959,
+      "fn": 6825,
+      "tp": 10943
+    }
+  }
+}
